@@ -129,6 +129,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-tinkersconstruct-0.0.2-ab1cf759741a/tinkersconstruct-0.0.2-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "1d77288c3db894e1fe3861359b16ecde075b098a5ed6b623840125b8afca905a",
+          "size": 20079168,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-tinkersconstruct-0.0.2-7f4f8c1ab3a1/tinkersconstruct-0.0.2-macos-arm64.clot"
+          ]
         }
       ]
     }

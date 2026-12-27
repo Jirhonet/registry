@@ -129,6 +129,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-mysticalagriculture-0.0.1-ab1cf759741a/mysticalagriculture-0.0.1-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "df32614bf88f16b1929a828c085deb80718e1adcf1f7e7fc2e0a7e94942ceed7",
+          "size": 7585152,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-mysticalagriculture-0.0.1-7f4f8c1ab3a1/mysticalagriculture-0.0.1-macos-arm64.clot"
+          ]
         }
       ]
     }

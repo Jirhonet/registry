@@ -301,6 +301,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-fallingleaves-0.0.1-ab1cf759741a/fallingleaves-0.0.1-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "52779dda0a016703fe4a5164c9c80159e7cb3e4073c390ab26c316dc2e22266a",
+          "size": 1675264,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-fallingleaves-0.0.1-7f4f8c1ab3a1/fallingleaves-0.0.1-macos-arm64.clot"
+          ]
         }
       ]
     }
