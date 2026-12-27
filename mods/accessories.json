@@ -305,6 +305,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-accessories-0.0.1-ab1cf759741a/accessories-0.0.1-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "18dfd68b99861fce3a6bbe4be1c93a64253676cbf145465d9511e0881e49a19f",
+          "size": 2670528,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-accessories-0.0.1-fe9b174f80e7/accessories-0.0.1-windows-x86_64.clot"
+          ]
         }
       ]
     },
@@ -461,6 +491,36 @@
           "marrow_version": "0.3.9",
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-accessories-0.0.2-4300b5e946b6/accessories-0.0.2-linux-x86_64.clot"
+          ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "259dbac9bebe8fbd4a8ef58532bd487831ded503b07df9e4defa5f40d7be035f",
+          "size": 2673600,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-accessories-0.0.2-fe9b174f80e7/accessories-0.0.2-windows-x86_64.clot"
           ]
         }
       ]

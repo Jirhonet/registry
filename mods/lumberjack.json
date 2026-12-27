@@ -70,8 +70,39 @@
           "urls": [
             "https://github.com/OneNoted/sinew/releases/download/v0.0.1/lumberjack-0.0.1.marrow"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "17350b9f354cae1eba866878173a8cb5b3913f91763a5b64c5078eacbaa6624d",
+          "size": 843072,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-lumberjack-0.0.1-fe9b174f80e7/lumberjack-0.0.1-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     },
     {
       "version": "0.0.2",
@@ -96,8 +127,39 @@
           "urls": [
             "https://github.com/OneNoted/sinew/releases/download/v0.0.2/lumberjack-0.0.2.marrow"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "2d8b07cbb95dc7b5562443d569f74a89968923465c5ab295631bc9d90ca2fd38",
+          "size": 853312,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-lumberjack-0.0.2-fe9b174f80e7/lumberjack-0.0.2-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     },
     {
       "version": "0.0.3",
@@ -122,8 +184,39 @@
           "urls": [
             "https://github.com/OneNoted/sinew/releases/download/v0.0.3/lumberjack-0.0.3.marrow"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "7456b4e3e3a6895b050974744a4942996ae2b4c2a99de0f740b941af72f4af8e",
+          "size": 974144,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-lumberjack-0.0.3-fe9b174f80e7/lumberjack-0.0.3-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     }
   ]
 }

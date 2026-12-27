@@ -646,8 +646,39 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-arcana-0.0.2-ab1cf759741a/arcana-0.0.2-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "9734266b3b3859936de8eeb5760042044bf7c538db29a7ad694ac7c7700cde1f",
+          "size": 566528,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-arcana-0.0.2-fe9b174f80e7/arcana-0.0.2-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     }
   ]
 }

@@ -52,8 +52,39 @@
           "urls": [
             "https://github.com/OneNoted/sinew/releases/download/v0.0.1/sinew-0.0.1.marrow"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "7ac98a246ad2277e4b3e1e1bcd28192b68fee7b17670bb5d00235da036caa8dc",
+          "size": 66752,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-sinew-0.0.1-fe9b174f80e7/sinew-0.0.1-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     },
     {
       "version": "0.0.2",
@@ -71,8 +102,39 @@
           "urls": [
             "https://github.com/OneNoted/sinew/releases/download/v0.0.2/sinew-0.0.2.marrow"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "bd2b839518cdd89e9a0cea021a1ab2490e5ef34bd1aa08c18309b3da997b729b",
+          "size": 66752,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-sinew-0.0.2-fe9b174f80e7/sinew-0.0.2-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     },
     {
       "version": "0.0.3",
@@ -90,8 +152,39 @@
           "urls": [
             "https://github.com/OneNoted/sinew/releases/download/v0.0.3/sinew-0.0.3.marrow"
           ]
+        },
+        {
+          "kind": "clot-windows-x86_64",
+          "blake3": "43bc66ff67d7d2afb4d3f6f4d36f4d3a7c049368e77b816a59f64c14e22c82c7",
+          "size": 66752,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-sinew-0.0.3-fe9b174f80e7/sinew-0.0.3-windows-x86_64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0xFE9B174F80E7DD57"
     }
   ]
 }
