@@ -211,6 +211,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-particlerain-0.0.1-ab1cf759741a/particlerain-0.0.1-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-linux-x86_64",
+          "blake3": "bc672dd7f008d891655f8ffa1604e24ef1ef616865c6ace7e38b87d4d1e23705",
+          "size": 2557760,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-particlerain-0.0.1-fe9b174f80e7/particlerain-0.0.1-linux-x86_64.clot"
+          ]
         }
       ]
     },
@@ -365,6 +395,36 @@
           "marrow_version": "0.3.10",
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-particlerain-0.0.2-ab1cf759741a/particlerain-0.0.2-linux-x86_64.clot"
+          ]
+        },
+        {
+          "kind": "clot-linux-x86_64",
+          "blake3": "56e60679efb7fbb960154c0479f8ed4dcac6719a4481816d2231088b230ec48b",
+          "size": 2557632,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-particlerain-0.0.2-fe9b174f80e7/particlerain-0.0.2-linux-x86_64.clot"
           ]
         }
       ]

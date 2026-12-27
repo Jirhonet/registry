@@ -125,6 +125,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-spartanweaponry-0.0.2-ab1cf759741a/spartanweaponry-0.0.2-linux-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-linux-x86_64",
+          "blake3": "ac689e441448266fd4bd1405a2e9cb29da7ca096f2bfb4b3eacf1087d2dada5b",
+          "size": 6236864,
+          "sdk_schema_hash": "0xFE9B174F80E7DD57",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            141,
+            92,
+            197,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.15",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-spartanweaponry-0.0.2-fe9b174f80e7/spartanweaponry-0.0.2-linux-x86_64.clot"
+          ]
         }
       ]
     }
