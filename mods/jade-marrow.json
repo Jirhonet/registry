@@ -60,8 +60,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.20/jade-marrow-assets-1a116bf2.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "696392e8fb0ca6ff00a2e63f5e9a6050b746c97a383802734404011784aba00b",
+          "size": 1530112,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.20-7f4f8c1ab3a1/jade-marrow-0.0.20-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.22",
@@ -94,8 +125,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.22/jade-marrow-assets-1a116bf2.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "60274204a2e4139e402f773f7564222b4a832fd2b55a8dacf43ed3af69985385",
+          "size": 1563136,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.22-7f4f8c1ab3a1/jade-marrow-0.0.22-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.23",
@@ -128,8 +190,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.23/jade-marrow-assets-1a116bf2.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "e660eba0d882b345ead034885c7752a76274225c32c38ee6c93e0a1969c0ef7f",
+          "size": 1563136,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.23-7f4f8c1ab3a1/jade-marrow-0.0.23-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.24",
@@ -162,8 +255,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.24/jade-marrow-assets-1a116bf2.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "9f22c8818ae64d712d0a3dbc727cbb32a9f667bc7ef1adb42eec56ee11999fb1",
+          "size": 1579712,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.24-7f4f8c1ab3a1/jade-marrow-0.0.24-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.25",
@@ -196,8 +320,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.25/jade-marrow-assets-1a116bf2.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "ce6d4a49b3faacbff7b5aace7d91edd06ba44df00fee5095a5bd9e01b00e5662",
+          "size": 1579712,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.25-7f4f8c1ab3a1/jade-marrow-0.0.25-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.26",
@@ -230,8 +385,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.26/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "129624dd4ce71d93239b335c320510152f000cff8d74d1e0c9430ee55d45935e",
+          "size": 1572736,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.26-7f4f8c1ab3a1/jade-marrow-0.0.26-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.27",
@@ -264,8 +450,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.27/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "279d43d285958ef3daaa598dd9421f20d417b6fa4ad12229ccfde35ae94ca375",
+          "size": 1589248,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.27-7f4f8c1ab3a1/jade-marrow-0.0.27-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.28",
@@ -298,8 +515,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.28/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "c094857439e07c280119b1c03350fcea1a7251c01a73439a5efa56fcc8a836c6",
+          "size": 1589248,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.28-7f4f8c1ab3a1/jade-marrow-0.0.28-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.29",
@@ -332,8 +580,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.29/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "692494c750e3513347f50e8cb379d79b2b521fc81931c3ed7a79219465aef619",
+          "size": 1589248,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.29-7f4f8c1ab3a1/jade-marrow-0.0.29-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.30",
@@ -366,8 +645,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.30/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "4ad367b8b6891d087a522d2b94901bc1b2c3c3a5bfd78d7ad9bf64693e8301ef",
+          "size": 1605824,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.30-7f4f8c1ab3a1/jade-marrow-0.0.30-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.31",
@@ -400,8 +710,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.31/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "1970e5778c7851eaf289cbc92ce7a71206c3f71d5e3db7341d2808f4004bb93f",
+          "size": 1638912,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.31-7f4f8c1ab3a1/jade-marrow-0.0.31-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.32",
@@ -434,8 +775,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.32/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "34602f62254082631ef4598c4f1451334482ce7a8fe306e96a706ee0b34ccb01",
+          "size": 1655424,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.32-7f4f8c1ab3a1/jade-marrow-0.0.32-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.33",
@@ -468,8 +840,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.33/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "36f7626d0dd649185ade888b4368c811b3bf827a78308b2bc6382cae29a5604c",
+          "size": 1671936,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.33-7f4f8c1ab3a1/jade-marrow-0.0.33-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.34",
@@ -502,8 +905,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.34/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "edae435640f742a0a0c2cb25c56abdcbc6306213a1127110863398743607b3f5",
+          "size": 1820736,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.34-7f4f8c1ab3a1/jade-marrow-0.0.34-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.35",
@@ -536,8 +970,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.35/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "f876162e1da1504599d1e81bfb1af5051cce58d4bd462398202dec9b3476015b",
+          "size": 1820736,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.35-7f4f8c1ab3a1/jade-marrow-0.0.35-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.36",
@@ -570,8 +1035,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.36/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "84f6dfb692edbb61c1270056e281ebe14f049cc9c1b4b6e522685c3d61a38368",
+          "size": 1837248,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.36-7f4f8c1ab3a1/jade-marrow-0.0.36-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     },
     {
       "version": "0.0.37",
@@ -604,8 +1100,39 @@
           "urls": [
             "https://github.com/dillyyss/jade-marrow/releases/download/v0.0.37/jade-marrow-assets-6d0f3d0e.zip"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "437606976ac573e0edd59db4db07d4569cc5b6e8130da293c0ee8dc959ede75f",
+          "size": 1837248,
+          "sdk_schema_hash": "0x7F4F8C1AB3A125D2",
+          "sdk_op_counts": [
+            42,
+            28,
+            4,
+            22,
+            6,
+            134,
+            92,
+            185,
+            175,
+            6,
+            18,
+            17,
+            9,
+            7,
+            5,
+            6,
+            8
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.14",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-jade-marrow-0.0.37-7f4f8c1ab3a1/jade-marrow-0.0.37-macos-arm64.clot"
+          ]
         }
-      ]
+      ],
+      "sdk_schema_hash": "0x7F4F8C1AB3A125D2"
     }
   ]
 }
